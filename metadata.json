@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Studio",
+  "description": "An application to generate images from text descriptions using the Gemini API. This app allows users to input a detailed prompt, select artistic styles and aspect ratios, and generate high-quality images. It includes user authentication and a history of generated images.",
+  "requestFramePermissions": []
+}
